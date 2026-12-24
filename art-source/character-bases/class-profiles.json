@@ -1,0 +1,164 @@
+{
+  "schema": 1,
+  "status": "authoring-only-not-wired",
+  "profiles": {
+    "assasin_female": {
+      "classId": "assasin",
+      "body": "female",
+      "base": "deep-earth-base-female.glb",
+      "dna": {
+        "muscle": 0.12,
+        "waist": -0.12,
+        "thighVolume": 0.15,
+        "calfVolume": 0.1
+      },
+      "retarget": "pending",
+      "garments": "pending"
+    },
+    "assasin_male": {
+      "classId": "assasin",
+      "body": "male",
+      "base": "deep-earth-base-male.glb",
+      "dna": {
+        "muscle": 0.12,
+        "waist": -0.12,
+        "thighVolume": 0.15,
+        "calfVolume": 0.1
+      },
+      "retarget": "pending",
+      "garments": "pending"
+    },
+    "shaman_female": {
+      "classId": "shaman",
+      "body": "female",
+      "base": "deep-earth-base-female.glb",
+      "dna": {
+        "chest": -0.1,
+        "shoulders": -0.12,
+        "waist": -0.07,
+        "arms": -0.1
+      },
+      "retarget": "pending",
+      "garments": "pending"
+    },
+    "shaman_male": {
+      "classId": "shaman",
+      "body": "male",
+      "base": "deep-earth-base-male.glb",
+      "dna": {
+        "chest": -0.1,
+        "shoulders": -0.12,
+        "waist": -0.07,
+        "arms": -0.1
+      },
+      "retarget": "pending",
+      "garments": "pending"
+    },
+    "sura_female": {
+      "classId": "sura",
+      "body": "female",
+      "base": "deep-earth-base-female.glb",
+      "dna": {
+        "chest": 0.08,
+        "shoulders": 0.1,
+        "muscle": 0.15,
+        "arms": 0.12
+      },
+      "retarget": "pending",
+      "garments": "pending"
+    },
+    "sura_male": {
+      "classId": "sura",
+      "body": "male",
+      "base": "deep-earth-base-male.glb",
+      "dna": {
+        "chest": 0.08,
+        "shoulders": 0.1,
+        "muscle": 0.15,
+        "arms": 0.12
+      },
+      "retarget": "pending",
+      "garments": "pending"
+    },
+    "warrior_female": {
+      "classId": "warrior",
+      "body": "female",
+      "base": "deep-earth-base-female.glb",
+      "dna": {
+        "chest": 0.2,
+        "shoulders": 0.25,
+        "muscle": 0.28,
+        "arms": 0.2,
+        "thighVolume": 0.18
+      },
+      "retarget": "pending",
+      "garments": "pending"
+    },
+    "warrior_male": {
+      "classId": "warrior",
+      "body": "male",
+      "base": "deep-earth-base-male.glb",
+      "dna": {
+        "chest": 0.2,
+        "shoulders": 0.25,
+        "muscle": 0.28,
+        "arms": 0.2,
+        "thighVolume": 0.18
+      },
+      "retarget": "pending",
+      "garments": "pending"
+    },
+    "knight_female": {
+      "classId": "knight",
+      "body": "female",
+      "base": "deep-earth-base-female.glb",
+      "dna": {
+        "chest": 0.13,
+        "shoulders": 0.15,
+        "hips": 0.08,
+        "thighVolume": 0.21
+      },
+      "retarget": "pending",
+      "garments": "pending"
+    },
+    "knight_male": {
+      "classId": "knight",
+      "body": "male",
+      "base": "deep-earth-base-male.glb",
+      "dna": {
+        "chest": 0.13,
+        "shoulders": 0.15,
+        "hips": 0.08,
+        "thighVolume": 0.21
+      },
+      "retarget": "pending",
+      "garments": "pending"
+    },
+    "necromancer_female": {
+      "classId": "necromancer",
+      "body": "female",
+      "base": "deep-earth-base-female.glb",
+      "dna": {
+        "chest": -0.13,
+        "waist": -0.13,
+        "arms": -0.12,
+        "shoulders": -0.09
+      },
+      "retarget": "pending",
+      "garments": "pending"
+    },
+    "necromancer_male": {
+      "classId": "necromancer",
+      "body": "male",
+      "base": "deep-earth-base-male.glb",
+      "dna": {
+        "chest": -0.13,
+        "waist": -0.13,
+        "arms": -0.12,
+        "shoulders": -0.09
+      },
+      "retarget": "pending",
+      "garments": "pending"
+    }
+  }
+}

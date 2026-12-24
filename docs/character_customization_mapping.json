@@ -1,0 +1,184 @@
+{
+  "schema": 1,
+  "normalization": {
+    "min": -1,
+    "max": 1,
+    "default": 0,
+    "precision": 2
+  },
+  "boneAliases": {
+    "pelvis": [
+      "Bip01 Pelvis",
+      "pelvis"
+    ],
+    "spine": [
+      "Bip01 Spine",
+      "spine_01"
+    ],
+    "chest": [
+      "Bip01 Spine1",
+      "spine_02"
+    ],
+    "upperChest": [
+      "Bip01 Spine2",
+      "spine_03"
+    ],
+    "head": [
+      "Bip01 Head",
+      "Head"
+    ],
+    "clavicleL": [
+      "Bip01 L Clavicle",
+      "clavicle_l"
+    ],
+    "clavicleR": [
+      "Bip01 R Clavicle",
+      "clavicle_r"
+    ],
+    "armL": [
+      "Bip01 L UpperArm",
+      "upperarm_l"
+    ],
+    "armR": [
+      "Bip01 R UpperArm",
+      "upperarm_r"
+    ],
+    "foreL": [
+      "Bip01 L ForeArm",
+      "lowerarm_l"
+    ],
+    "foreR": [
+      "Bip01 R ForeArm",
+      "lowerarm_r"
+    ],
+    "thighL": [
+      "Bip01 L Thigh",
+      "thigh_l"
+    ],
+    "thighR": [
+      "Bip01 R Thigh",
+      "thigh_r"
+    ],
+    "calfL": [
+      "Bip01 L Calf",
+      "calf_l"
+    ],
+    "calfR": [
+      "Bip01 R Calf",
+      "calf_r"
+    ]
+  },
+  "morphNames": {
+    "shoulders": [
+      "DE_shoulders_pos",
+      "DE_shoulders_neg"
+    ],
+    "chest": [
+      "DE_chest_pos",
+      "DE_chest_neg"
+    ],
+    "waist": [
+      "DE_waist_pos",
+      "DE_waist_neg"
+    ],
+    "hips": [
+      "DE_hips_pos",
+      "DE_hips_neg"
+    ],
+    "arms": [
+      "DE_arms_pos",
+      "DE_arms_neg"
+    ],
+    "legs": [
+      "DE_legs_pos",
+      "DE_legs_neg"
+    ],
+    "head": [
+      "DE_head_pos",
+      "DE_head_neg"
+    ],
+    "noseWidth": [
+      "DE_noseWidth_pos",
+      "DE_noseWidth_neg"
+    ],
+    "noseDepth": [
+      "DE_noseDepth_pos",
+      "DE_noseDepth_neg"
+    ],
+    "eyes": [
+      "DE_eyes_pos",
+      "DE_eyes_neg"
+    ],
+    "mouth": [
+      "DE_mouth_pos",
+      "DE_mouth_neg"
+    ],
+    "chin": [
+      "DE_chin_pos",
+      "DE_chin_neg"
+    ],
+    "cheeks": [
+      "DE_cheeks_pos",
+      "DE_cheeks_neg"
+    ],
+    "muscle": [
+      "DE_muscle_pos",
+      "DE_muscle_neg"
+    ],
+    "eyeSize": [
+      "DE_eyeSize_pos",
+      "DE_eyeSize_neg"
+    ],
+    "eyeSpacing": [
+      "DE_eyeSpacing_pos",
+      "DE_eyeSpacing_neg"
+    ],
+    "browHeight": [
+      "DE_browHeight_pos",
+      "DE_browHeight_neg"
+    ],
+    "browWidth": [
+      "DE_browWidth_pos",
+      "DE_browWidth_neg"
+    ],
+    "mouthHeight": [
+      "DE_mouthHeight_pos",
+      "DE_mouthHeight_neg"
+    ],
+    "jaw": [
+      "DE_jaw_pos",
+      "DE_jaw_neg"
+    ],
+    "faceWidth": [
+      "DE_faceWidth_pos",
+      "DE_faceWidth_neg"
+    ],
+    "breastVolume": [
+      "DE_breastVolume_pos",
+      "DE_breastVolume_neg"
+    ],
+    "gluteVolume": [
+      "DE_gluteVolume_pos",
+      "DE_gluteVolume_neg"
+    ],
+    "thighVolume": [
+      "DE_thighVolume_pos",
+      "DE_thighVolume_neg"
+    ],
+    "calfVolume": [
+      "DE_calfVolume_pos",
+      "DE_calfVolume_neg"
+    ],
+    "abdomen": [
+      "DE_abdomen_pos",
+      "DE_abdomen_neg"
+    ]
+  },
+  "coverageMetadata": {
+    "body": "deBodyRegion97",
+    "gear": "deCoverage97",
+    "rigid": "deRigidSlot97",
+    "offset": "deFitOffset97"
+  },
+  "notes": "Runtime mirror in CharacterCustomizationManager97 in canvas-compat.js. Keep this file and runtime mapping in sync; CI checks equivalence."
+}

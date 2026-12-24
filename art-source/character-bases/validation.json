@@ -1,0 +1,608 @@
+{
+  "male": {
+    "base": {
+      "vertices": 7002,
+      "triangles": 14000,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "components": 1,
+      "bones": 21,
+      "weight_max_error": 4.7497451305389404e-08,
+      "shape_keys": {
+        "DE_breastVolume_pos": {
+          "changed_vertices": 799,
+          "max_delta_m": 0.033113
+        },
+        "DE_breastVolume_neg": {
+          "changed_vertices": 780,
+          "max_delta_m": 0.021854
+        },
+        "DE_gluteVolume_pos": {
+          "changed_vertices": 614,
+          "max_delta_m": 0.05093
+        },
+        "DE_gluteVolume_neg": {
+          "changed_vertices": 614,
+          "max_delta_m": 0.05093
+        },
+        "DE_waist_pos": {
+          "changed_vertices": 802,
+          "max_delta_m": 0.028527
+        },
+        "DE_waist_neg": {
+          "changed_vertices": 802,
+          "max_delta_m": 0.028527
+        },
+        "DE_hips_pos": {
+          "changed_vertices": 1120,
+          "max_delta_m": 0.026175
+        },
+        "DE_hips_neg": {
+          "changed_vertices": 1120,
+          "max_delta_m": 0.026175
+        },
+        "DE_thighVolume_pos": {
+          "changed_vertices": 1099,
+          "max_delta_m": 0.022428
+        },
+        "DE_thighVolume_neg": {
+          "changed_vertices": 1099,
+          "max_delta_m": 0.022428
+        },
+        "DE_calfVolume_pos": {
+          "changed_vertices": 760,
+          "max_delta_m": 0.022331
+        },
+        "DE_calfVolume_neg": {
+          "changed_vertices": 760,
+          "max_delta_m": 0.022331
+        },
+        "DE_abdomen_pos": {
+          "changed_vertices": 322,
+          "max_delta_m": 0.029029
+        },
+        "DE_abdomen_neg": {
+          "changed_vertices": 322,
+          "max_delta_m": 0.029029
+        },
+        "DE_muscle_pos": {
+          "changed_vertices": 2648,
+          "max_delta_m": 0.015795
+        },
+        "DE_muscle_neg": {
+          "changed_vertices": 2648,
+          "max_delta_m": 0.015795
+        },
+        "DE_chest_pos": {
+          "changed_vertices": 1316,
+          "max_delta_m": 0.021305
+        },
+        "DE_chest_neg": {
+          "changed_vertices": 1316,
+          "max_delta_m": 0.021305
+        },
+        "DE_shoulders_pos": {
+          "changed_vertices": 1184,
+          "max_delta_m": 0.022853
+        },
+        "DE_shoulders_neg": {
+          "changed_vertices": 1184,
+          "max_delta_m": 0.022853
+        },
+        "DE_arms_pos": {
+          "changed_vertices": 1813,
+          "max_delta_m": 0.013799
+        },
+        "DE_arms_neg": {
+          "changed_vertices": 1813,
+          "max_delta_m": 0.013799
+        },
+        "DE_legs_pos": {
+          "changed_vertices": 2871,
+          "max_delta_m": 0.009303
+        },
+        "DE_legs_neg": {
+          "changed_vertices": 2871,
+          "max_delta_m": 0.009303
+        },
+        "DE_head_pos": {
+          "changed_vertices": 702,
+          "max_delta_m": 0.007493
+        },
+        "DE_head_neg": {
+          "changed_vertices": 702,
+          "max_delta_m": 0.007493
+        }
+      }
+    },
+    "export": {
+      "bytes": 1117216,
+      "skin_joints": 21,
+      "morph_targets": 26
+    },
+    "individual_keys": {
+      "Basis": {
+        "samples": 8541,
+        "minimum_signed_clearance_m": 0.0149,
+        "penetration_samples": 0,
+        "near_contact_samples": 0
+      },
+      "DE_breastVolume_pos": {
+        "samples": 8541,
+        "minimum_signed_clearance_m": 0.015031,
+        "penetration_samples": 0,
+        "near_contact_samples": 0
+      },
+      "DE_breastVolume_neg": {
+        "samples": 8541,
+        "minimum_signed_clearance_m": 0.014997,
+        "penetration_samples": 0,
+        "near_contact_samples": 0
+      },
+      "DE_gluteVolume_pos": {
+        "samples": 8541,
+        "minimum_signed_clearance_m": 0.0149,
+        "penetration_samples": 0,
+        "near_contact_samples": 0
+      },
+      "DE_gluteVolume_neg": {
+        "samples": 8541,
+        "minimum_signed_clearance_m": 0.0149,
+        "penetration_samples": 0,
+        "near_contact_samples": 0
+      },
+      "DE_waist_pos": {
+        "samples": 8541,
+        "minimum_signed_clearance_m": 0.014997,
+        "penetration_samples": 0,
+        "near_contact_samples": 0
+      },
+      "DE_waist_neg": {
+        "samples": 8541,
+        "minimum_signed_clearance_m": 0.014193,
+        "penetration_samples": 0,
+        "near_contact_samples": 0
+      },
+      "DE_hips_pos": {
+        "samples": 8541,
+        "minimum_signed_clearance_m": 0.0149,
+        "penetration_samples": 0,
+        "near_contact_samples": 0
+      },
+      "DE_hips_neg": {
+        "samples": 8541,
+        "minimum_signed_clearance_m": 0.0149,
+        "penetration_samples": 0,
+        "near_contact_samples": 0
+      },
+      "DE_thighVolume_pos": {
+        "samples": 8541,
+        "minimum_signed_clearance_m": 0.0149,
+        "penetration_samples": 0,
+        "near_contact_samples": 0
+      },
+      "DE_thighVolume_neg": {
+        "samples": 8541,
+        "minimum_signed_clearance_m": 0.0149,
+        "penetration_samples": 0,
+        "near_contact_samples": 0
+      },
+      "DE_calfVolume_pos": {
+        "samples": 8541,
+        "minimum_signed_clearance_m": 0.0149,
+        "penetration_samples": 0,
+        "near_contact_samples": 0
+      },
+      "DE_calfVolume_neg": {
+        "samples": 8541,
+        "minimum_signed_clearance_m": 0.0149,
+        "penetration_samples": 0,
+        "near_contact_samples": 0
+      },
+      "DE_abdomen_pos": {
+        "samples": 8541,
+        "minimum_signed_clearance_m": 0.0149,
+        "penetration_samples": 0,
+        "near_contact_samples": 0
+      },
+      "DE_abdomen_neg": {
+        "samples": 8541,
+        "minimum_signed_clearance_m": 0.0149,
+        "penetration_samples": 0,
+        "near_contact_samples": 0
+      },
+      "DE_muscle_pos": {
+        "samples": 8541,
+        "minimum_signed_clearance_m": 0.014306,
+        "penetration_samples": 0,
+        "near_contact_samples": 0
+      },
+      "DE_muscle_neg": {
+        "samples": 8541,
+        "minimum_signed_clearance_m": 0.014997,
+        "penetration_samples": 0,
+        "near_contact_samples": 0
+      },
+      "DE_chest_pos": {
+        "samples": 8541,
+        "minimum_signed_clearance_m": 0.014742,
+        "penetration_samples": 0,
+        "near_contact_samples": 0
+      },
+      "DE_chest_neg": {
+        "samples": 8541,
+        "minimum_signed_clearance_m": 0.014635,
+        "penetration_samples": 0,
+        "near_contact_samples": 0
+      },
+      "DE_shoulders_pos": {
+        "samples": 8541,
+        "minimum_signed_clearance_m": 0.014997,
+        "penetration_samples": 0,
+        "near_contact_samples": 0
+      },
+      "DE_shoulders_neg": {
+        "samples": 8541,
+        "minimum_signed_clearance_m": 0.013656,
+        "penetration_samples": 0,
+        "near_contact_samples": 0
+      },
+      "DE_arms_pos": {
+        "samples": 8541,
+        "minimum_signed_clearance_m": 0.0149,
+        "penetration_samples": 0,
+        "near_contact_samples": 0
+      },
+      "DE_arms_neg": {
+        "samples": 8541,
+        "minimum_signed_clearance_m": 0.0149,
+        "penetration_samples": 0,
+        "near_contact_samples": 0
+      },
+      "DE_legs_pos": {
+        "samples": 8541,
+        "minimum_signed_clearance_m": 0.0149,
+        "penetration_samples": 0,
+        "near_contact_samples": 0
+      },
+      "DE_legs_neg": {
+        "samples": 8541,
+        "minimum_signed_clearance_m": 0.0149,
+        "penetration_samples": 0,
+        "near_contact_samples": 0
+      },
+      "DE_head_pos": {
+        "samples": 8541,
+        "minimum_signed_clearance_m": 0.0149,
+        "penetration_samples": 0,
+        "near_contact_samples": 0
+      },
+      "DE_head_neg": {
+        "samples": 8541,
+        "minimum_signed_clearance_m": 0.0149,
+        "penetration_samples": 0,
+        "near_contact_samples": 0
+      }
+    },
+    "combined": {
+      "samples": 8541,
+      "minimum_signed_clearance_m": 0.014879,
+      "penetration_samples": 0,
+      "near_contact_samples": 0
+    },
+    "pose": {
+      "samples": 8541,
+      "minimum_signed_clearance_m": 0.007808,
+      "penetration_samples": 0,
+      "near_contact_samples": 0
+    },
+    "roundtrip_blender": {
+      "bones": 21,
+      "shape_keys": 26,
+      "vertices": 7002
+    }
+  },
+  "female": {
+    "base": {
+      "vertices": 7002,
+      "triangles": 14000,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "components": 1,
+      "bones": 21,
+      "weight_max_error": 4.470348358154297e-08,
+      "shape_keys": {
+        "DE_breastVolume_pos": {
+          "changed_vertices": 946,
+          "max_delta_m": 0.043986
+        },
+        "DE_breastVolume_neg": {
+          "changed_vertices": 932,
+          "max_delta_m": 0.029031
+        },
+        "DE_gluteVolume_pos": {
+          "changed_vertices": 637,
+          "max_delta_m": 0.050944
+        },
+        "DE_gluteVolume_neg": {
+          "changed_vertices": 637,
+          "max_delta_m": 0.050944
+        },
+        "DE_waist_pos": {
+          "changed_vertices": 953,
+          "max_delta_m": 0.026637
+        },
+        "DE_waist_neg": {
+          "changed_vertices": 953,
+          "max_delta_m": 0.026637
+        },
+        "DE_hips_pos": {
+          "changed_vertices": 1179,
+          "max_delta_m": 0.027129
+        },
+        "DE_hips_neg": {
+          "changed_vertices": 1179,
+          "max_delta_m": 0.027129
+        },
+        "DE_thighVolume_pos": {
+          "changed_vertices": 1079,
+          "max_delta_m": 0.022428
+        },
+        "DE_thighVolume_neg": {
+          "changed_vertices": 1079,
+          "max_delta_m": 0.022428
+        },
+        "DE_calfVolume_pos": {
+          "changed_vertices": 751,
+          "max_delta_m": 0.022331
+        },
+        "DE_calfVolume_neg": {
+          "changed_vertices": 751,
+          "max_delta_m": 0.022331
+        },
+        "DE_abdomen_pos": {
+          "changed_vertices": 399,
+          "max_delta_m": 0.029126
+        },
+        "DE_abdomen_neg": {
+          "changed_vertices": 399,
+          "max_delta_m": 0.029126
+        },
+        "DE_muscle_pos": {
+          "changed_vertices": 2816,
+          "max_delta_m": 0.016266
+        },
+        "DE_muscle_neg": {
+          "changed_vertices": 2816,
+          "max_delta_m": 0.016266
+        },
+        "DE_chest_pos": {
+          "changed_vertices": 1457,
+          "max_delta_m": 0.02137
+        },
+        "DE_chest_neg": {
+          "changed_vertices": 1457,
+          "max_delta_m": 0.02137
+        },
+        "DE_shoulders_pos": {
+          "changed_vertices": 1221,
+          "max_delta_m": 0.022953
+        },
+        "DE_shoulders_neg": {
+          "changed_vertices": 1221,
+          "max_delta_m": 0.022953
+        },
+        "DE_arms_pos": {
+          "changed_vertices": 1665,
+          "max_delta_m": 0.013806
+        },
+        "DE_arms_neg": {
+          "changed_vertices": 1665,
+          "max_delta_m": 0.013806
+        },
+        "DE_legs_pos": {
+          "changed_vertices": 2904,
+          "max_delta_m": 0.009303
+        },
+        "DE_legs_neg": {
+          "changed_vertices": 2904,
+          "max_delta_m": 0.009303
+        },
+        "DE_head_pos": {
+          "changed_vertices": 701,
+          "max_delta_m": 0.007493
+        },
+        "DE_head_neg": {
+          "changed_vertices": 701,
+          "max_delta_m": 0.007493
+        }
+      }
+    },
+    "export": {
+      "bytes": 1132836,
+      "skin_joints": 21,
+      "morph_targets": 26
+    },
+    "individual_keys": {
+      "Basis": {
+        "samples": 10264,
+        "minimum_signed_clearance_m": 0.014576,
+        "penetration_samples": 0,
+        "near_contact_samples": 0
+      },
+      "DE_breastVolume_pos": {
+        "samples": 10264,
+        "minimum_signed_clearance_m": 0.014576,
+        "penetration_samples": 0,
+        "near_contact_samples": 0
+      },
+      "DE_breastVolume_neg": {
+        "samples": 10264,
+        "minimum_signed_clearance_m": 0.014576,
+        "penetration_samples": 0,
+        "near_contact_samples": 0
+      },
+      "DE_gluteVolume_pos": {
+        "samples": 10264,
+        "minimum_signed_clearance_m": 0.014576,
+        "penetration_samples": 0,
+        "near_contact_samples": 0
+      },
+      "DE_gluteVolume_neg": {
+        "samples": 10264,
+        "minimum_signed_clearance_m": 0.014576,
+        "penetration_samples": 0,
+        "near_contact_samples": 0
+      },
+      "DE_waist_pos": {
+        "samples": 10264,
+        "minimum_signed_clearance_m": 0.014865,
+        "penetration_samples": 0,
+        "near_contact_samples": 0
+      },
+      "DE_waist_neg": {
+        "samples": 10264,
+        "minimum_signed_clearance_m": 0.014576,
+        "penetration_samples": 0,
+        "near_contact_samples": 0
+      },
+      "DE_hips_pos": {
+        "samples": 10264,
+        "minimum_signed_clearance_m": 0.014576,
+        "penetration_samples": 0,
+        "near_contact_samples": 0
+      },
+      "DE_hips_neg": {
+        "samples": 10264,
+        "minimum_signed_clearance_m": 0.014879,
+        "penetration_samples": 0,
+        "near_contact_samples": 0
+      },
+      "DE_thighVolume_pos": {
+        "samples": 10264,
+        "minimum_signed_clearance_m": 0.014576,
+        "penetration_samples": 0,
+        "near_contact_samples": 0
+      },
+      "DE_thighVolume_neg": {
+        "samples": 10264,
+        "minimum_signed_clearance_m": 0.014576,
+        "penetration_samples": 0,
+        "near_contact_samples": 0
+      },
+      "DE_calfVolume_pos": {
+        "samples": 10264,
+        "minimum_signed_clearance_m": 0.014576,
+        "penetration_samples": 0,
+        "near_contact_samples": 0
+      },
+      "DE_calfVolume_neg": {
+        "samples": 10264,
+        "minimum_signed_clearance_m": 0.014576,
+        "penetration_samples": 0,
+        "near_contact_samples": 0
+      },
+      "DE_abdomen_pos": {
+        "samples": 10264,
+        "minimum_signed_clearance_m": 0.014576,
+        "penetration_samples": 0,
+        "near_contact_samples": 0
+      },
+      "DE_abdomen_neg": {
+        "samples": 10264,
+        "minimum_signed_clearance_m": 0.014576,
+        "penetration_samples": 0,
+        "near_contact_samples": 0
+      },
+      "DE_muscle_pos": {
+        "samples": 10264,
+        "minimum_signed_clearance_m": 0.014416,
+        "penetration_samples": 0,
+        "near_contact_samples": 0
+      },
+      "DE_muscle_neg": {
+        "samples": 10264,
+        "minimum_signed_clearance_m": 0.014842,
+        "penetration_samples": 0,
+        "near_contact_samples": 0
+      },
+      "DE_chest_pos": {
+        "samples": 10264,
+        "minimum_signed_clearance_m": 0.01264,
+        "penetration_samples": 0,
+        "near_contact_samples": 0
+      },
+      "DE_chest_neg": {
+        "samples": 10264,
+        "minimum_signed_clearance_m": 0.013818,
+        "penetration_samples": 0,
+        "near_contact_samples": 0
+      },
+      "DE_shoulders_pos": {
+        "samples": 10264,
+        "minimum_signed_clearance_m": 0.014576,
+        "penetration_samples": 0,
+        "near_contact_samples": 0
+      },
+      "DE_shoulders_neg": {
+        "samples": 10264,
+        "minimum_signed_clearance_m": 0.013057,
+        "penetration_samples": 0,
+        "near_contact_samples": 0
+      },
+      "DE_arms_pos": {
+        "samples": 10264,
+        "minimum_signed_clearance_m": 0.014576,
+        "penetration_samples": 0,
+        "near_contact_samples": 0
+      },
+      "DE_arms_neg": {
+        "samples": 10264,
+        "minimum_signed_clearance_m": 0.014576,
+        "penetration_samples": 0,
+        "near_contact_samples": 0
+      },
+      "DE_legs_pos": {
+        "samples": 10264,
+        "minimum_signed_clearance_m": 0.014576,
+        "penetration_samples": 0,
+        "near_contact_samples": 0
+      },
+      "DE_legs_neg": {
+        "samples": 10264,
+        "minimum_signed_clearance_m": 0.014576,
+        "penetration_samples": 0,
+        "near_contact_samples": 0
+      },
+      "DE_head_pos": {
+        "samples": 10264,
+        "minimum_signed_clearance_m": 0.014576,
+        "penetration_samples": 0,
+        "near_contact_samples": 0
+      },
+      "DE_head_neg": {
+        "samples": 10264,
+        "minimum_signed_clearance_m": 0.014576,
+        "penetration_samples": 0,
+        "near_contact_samples": 0
+      }
+    },
+    "combined": {
+      "samples": 10264,
+      "minimum_signed_clearance_m": 0.01274,
+      "penetration_samples": 0,
+      "near_contact_samples": 0
+    },
+    "pose": {
+      "samples": 10264,
+      "minimum_signed_clearance_m": 0.012413,
+      "penetration_samples": 0,
+      "near_contact_samples": 0
+    },
+    "roundtrip_blender": {
+      "bones": 21,
+      "shape_keys": 26,
+      "vertices": 7002
+    }
+  }
+}
