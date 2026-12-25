@@ -1,0 +1,186 @@
+{
+  "male": {
+    "glb": {
+      "joints": 21,
+      "body_keys": 52,
+      "body_primitives": 4,
+      "skin_vertex_color": true,
+      "mask_materials": [
+        "DE_mask_boots",
+        "DE_mask_trousers",
+        "DE_mask_tunic",
+        "DE_skin"
+      ]
+    },
+    "neutral": {
+      "DE_tunic": {
+        "samples": 13907,
+        "minimum_signed_clearance_m": 0.011392,
+        "penetration_samples": 0,
+        "near_contact_samples": 0
+      },
+      "DE_trousers": {
+        "samples": 24650,
+        "minimum_signed_clearance_m": 0.007391,
+        "penetration_samples": 0,
+        "near_contact_samples": 0
+      },
+      "DE_boots": {
+        "samples": 13422,
+        "minimum_signed_clearance_m": 0.013014,
+        "penetration_samples": 0,
+        "near_contact_samples": 0
+      },
+      "DE_cuirass": {
+        "samples": 3859,
+        "minimum_signed_clearance_m": 0.013185,
+        "penetration_samples": 0,
+        "near_contact_samples": 0
+      }
+    },
+    "combined": {
+      "DE_tunic": {
+        "samples": 13907,
+        "minimum_signed_clearance_m": 0.010649,
+        "penetration_samples": 0,
+        "near_contact_samples": 0
+      },
+      "DE_trousers": {
+        "samples": 24650,
+        "minimum_signed_clearance_m": 0.006419,
+        "penetration_samples": 0,
+        "near_contact_samples": 0
+      },
+      "DE_boots": {
+        "samples": 13422,
+        "minimum_signed_clearance_m": 0.013014,
+        "penetration_samples": 0,
+        "near_contact_samples": 0
+      },
+      "DE_cuirass": {
+        "samples": 3859,
+        "minimum_signed_clearance_m": 0.003725,
+        "penetration_samples": 0,
+        "near_contact_samples": 0
+      }
+    },
+    "combined_pose": {
+      "DE_tunic": {
+        "samples": 13907,
+        "minimum_signed_clearance_m": 0.001302,
+        "penetration_samples": 0,
+        "near_contact_samples": 5
+      },
+      "DE_trousers": {
+        "samples": 24650,
+        "minimum_signed_clearance_m": -0.009861,
+        "penetration_samples": 109,
+        "near_contact_samples": 132
+      },
+      "DE_boots": {
+        "samples": 13422,
+        "minimum_signed_clearance_m": 0.008743,
+        "penetration_samples": 0,
+        "near_contact_samples": 0
+      },
+      "DE_cuirass": {
+        "samples": 3859,
+        "minimum_signed_clearance_m": 0.003754,
+        "penetration_samples": 0,
+        "near_contact_samples": 0
+      }
+    }
+  },
+  "female": {
+    "glb": {
+      "joints": 21,
+      "body_keys": 52,
+      "body_primitives": 4,
+      "skin_vertex_color": true,
+      "mask_materials": [
+        "DE_mask_boots",
+        "DE_mask_trousers",
+        "DE_mask_tunic",
+        "DE_skin"
+      ]
+    },
+    "neutral": {
+      "DE_tunic": {
+        "samples": 15951,
+        "minimum_signed_clearance_m": 0.010293,
+        "penetration_samples": 0,
+        "near_contact_samples": 0
+      },
+      "DE_trousers": {
+        "samples": 24919,
+        "minimum_signed_clearance_m": 0.007391,
+        "penetration_samples": 0,
+        "near_contact_samples": 0
+      },
+      "DE_boots": {
+        "samples": 13214,
+        "minimum_signed_clearance_m": 0.013883,
+        "penetration_samples": 0,
+        "near_contact_samples": 0
+      },
+      "DE_cuirass": {
+        "samples": 5326,
+        "minimum_signed_clearance_m": 0.010293,
+        "penetration_samples": 0,
+        "near_contact_samples": 0
+      }
+    },
+    "combined": {
+      "DE_tunic": {
+        "samples": 15951,
+        "minimum_signed_clearance_m": 0.010595,
+        "penetration_samples": 0,
+        "near_contact_samples": 0
+      },
+      "DE_trousers": {
+        "samples": 24919,
+        "minimum_signed_clearance_m": 0.006431,
+        "penetration_samples": 0,
+        "near_contact_samples": 0
+      },
+      "DE_boots": {
+        "samples": 13214,
+        "minimum_signed_clearance_m": 0.013883,
+        "penetration_samples": 0,
+        "near_contact_samples": 0
+      },
+      "DE_cuirass": {
+        "samples": 5326,
+        "minimum_signed_clearance_m": 0.003643,
+        "penetration_samples": 0,
+        "near_contact_samples": 0
+      }
+    },
+    "combined_pose": {
+      "DE_tunic": {
+        "samples": 15951,
+        "minimum_signed_clearance_m": 0.007927,
+        "penetration_samples": 0,
+        "near_contact_samples": 0
+      },
+      "DE_trousers": {
+        "samples": 24919,
+        "minimum_signed_clearance_m": -0.009667,
+        "penetration_samples": 32,
+        "near_contact_samples": 32
+      },
+      "DE_boots": {
+        "samples": 13214,
+        "minimum_signed_clearance_m": 0.013396,
+        "penetration_samples": 0,
+        "near_contact_samples": 0
+      },
+      "DE_cuirass": {
+        "samples": 5326,
+        "minimum_signed_clearance_m": 0.003641,
+        "penetration_samples": 0,
+        "near_contact_samples": 0
+      }
+    }
+  }
+}

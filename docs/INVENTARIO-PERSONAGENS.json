@@ -1,0 +1,947 @@
+{
+  "source": {
+    "repo": "frison123/Deep-Earth",
+    "branch": "online-development-copy",
+    "commit": "a82dba4fd61237c0771bd3131519bff0869cdafd"
+  },
+  "files": [
+    {
+      "source": "app/src/main/assets/game/art/9165/hair_3_4.png",
+      "destination": "src/main/assets/game/art/9165/hair_3_4.png",
+      "gitBlob": "b1a9d9d22eaa32703278761d8107fd7b17b95eaa",
+      "bytes": 1279803
+    },
+    {
+      "source": "app/src/main/assets/game/art/9165/warrior_BlackSnake1.png",
+      "destination": "src/main/assets/game/art/9165/warrior_BlackSnake1.png",
+      "gitBlob": "b0677aeabd6dfcb5d51b5c92922b8ca5812a8ecd",
+      "bytes": 5837793
+    },
+    {
+      "source": "app/src/main/assets/game/art/9165/warrior_face.png",
+      "destination": "src/main/assets/game/art/9165/warrior_face.png",
+      "gitBlob": "1d89abb3d068a31bcb430fe6b11660f51038fa70",
+      "bytes": 721386
+    },
+    {
+      "source": "app/src/main/assets/game/art/9171/assasin_female_face.png",
+      "destination": "src/main/assets/game/art/9171/assasin_female_face.png",
+      "gitBlob": "2b67b826462ee7c0624bc3e4df4ebf89047160ac",
+      "bytes": 757301
+    },
+    {
+      "source": "app/src/main/assets/game/art/9171/assasin_female_hair.png",
+      "destination": "src/main/assets/game/art/9171/assasin_female_hair.png",
+      "gitBlob": "f5d4418a04744b969139f47f5615c7de56dccd11",
+      "bytes": 764227
+    },
+    {
+      "source": "app/src/main/assets/game/art/9171/assasin_female_outfit.png",
+      "destination": "src/main/assets/game/art/9171/assasin_female_outfit.png",
+      "gitBlob": "509c15030fcd23103ca0f19113e3ea777e4b6c98",
+      "bytes": 3177622
+    },
+    {
+      "source": "app/src/main/assets/game/art/9171/assasin_male_face.png",
+      "destination": "src/main/assets/game/art/9171/assasin_male_face.png",
+      "gitBlob": "0bfa67452b5e66d26921f38b84381812781fb17b",
+      "bytes": 926751
+    },
+    {
+      "source": "app/src/main/assets/game/art/9171/assasin_male_hair.png",
+      "destination": "src/main/assets/game/art/9171/assasin_male_hair.png",
+      "gitBlob": "1de23876e7638e459dbef49a7d2199da380c4c2c",
+      "bytes": 1322491
+    },
+    {
+      "source": "app/src/main/assets/game/art/9171/assasin_male_outfit.png",
+      "destination": "src/main/assets/game/art/9171/assasin_male_outfit.png",
+      "gitBlob": "0807bf112a10368f557b3e31ca577569a0210694",
+      "bytes": 3360169
+    },
+    {
+      "source": "app/src/main/assets/game/art/9171/shaman_female_face.png",
+      "destination": "src/main/assets/game/art/9171/shaman_female_face.png",
+      "gitBlob": "b49be0f233184128c1f22fdc68acfecb2a65e743",
+      "bytes": 761015
+    },
+    {
+      "source": "app/src/main/assets/game/art/9171/shaman_female_hair.png",
+      "destination": "src/main/assets/game/art/9171/shaman_female_hair.png",
+      "gitBlob": "a992d9ecf42304637a024062d6bc7e5e97ac9478",
+      "bytes": 5056499
+    },
+    {
+      "source": "app/src/main/assets/game/art/9171/shaman_female_outfit.png",
+      "destination": "src/main/assets/game/art/9171/shaman_female_outfit.png",
+      "gitBlob": "681af54a939631a947f20d8e8b556b7538a0bdaf",
+      "bytes": 4006272
+    },
+    {
+      "source": "app/src/main/assets/game/art/9171/shaman_male_face.png",
+      "destination": "src/main/assets/game/art/9171/shaman_male_face.png",
+      "gitBlob": "920dc5b21b46c494e433f327409c13f39515cfe2",
+      "bytes": 933182
+    },
+    {
+      "source": "app/src/main/assets/game/art/9171/shaman_male_hair.png",
+      "destination": "src/main/assets/game/art/9171/shaman_male_hair.png",
+      "gitBlob": "0fbbf2072525035b12b0a75fbafa2f0f5cce7e10",
+      "bytes": 1402989
+    },
+    {
+      "source": "app/src/main/assets/game/art/9171/shaman_male_outfit.png",
+      "destination": "src/main/assets/game/art/9171/shaman_male_outfit.png",
+      "gitBlob": "e7cbeadbd382b4959acf246f92b4b5121f022c63",
+      "bytes": 3795858
+    },
+    {
+      "source": "app/src/main/assets/game/art/9171/sura_female_face.png",
+      "destination": "src/main/assets/game/art/9171/sura_female_face.png",
+      "gitBlob": "2233a3b5151bb3f8593bfbe8fa0a68d3568574bb",
+      "bytes": 988670
+    },
+    {
+      "source": "app/src/main/assets/game/art/9171/sura_female_hair.png",
+      "destination": "src/main/assets/game/art/9171/sura_female_hair.png",
+      "gitBlob": "dbc316ba5918cfd7aef9309491e34bf5bf984a0a",
+      "bytes": 1327855
+    },
+    {
+      "source": "app/src/main/assets/game/art/9171/sura_female_outfit.png",
+      "destination": "src/main/assets/game/art/9171/sura_female_outfit.png",
+      "gitBlob": "22ba45e0f5dadeabab0a3785c699ec1cb7bcf858",
+      "bytes": 4218837
+    },
+    {
+      "source": "app/src/main/assets/game/art/9171/sura_male_face.png",
+      "destination": "src/main/assets/game/art/9171/sura_male_face.png",
+      "gitBlob": "22819526174801aba33f0e210c6a408d976980c8",
+      "bytes": 820096
+    },
+    {
+      "source": "app/src/main/assets/game/art/9171/sura_male_hair.png",
+      "destination": "src/main/assets/game/art/9171/sura_male_hair.png",
+      "gitBlob": "baf68d64e1038022460378319a9b568525837696",
+      "bytes": 5247341
+    },
+    {
+      "source": "app/src/main/assets/game/art/9171/sura_male_outfit.png",
+      "destination": "src/main/assets/game/art/9171/sura_male_outfit.png",
+      "gitBlob": "9cf2dd12e1f2ccb4e29150e9738b458ed0e14e82",
+      "bytes": 3369984
+    },
+    {
+      "source": "app/src/main/assets/game/art/9171/warrior_female_face.png",
+      "destination": "src/main/assets/game/art/9171/warrior_female_face.png",
+      "gitBlob": "7e156efa6ffed4fb4d1a927dc1ae32c384ac67b4",
+      "bytes": 946545
+    },
+    {
+      "source": "app/src/main/assets/game/art/9171/warrior_female_hair.png",
+      "destination": "src/main/assets/game/art/9171/warrior_female_hair.png",
+      "gitBlob": "060686f96730412eef94aec858dadf993c097289",
+      "bytes": 3901009
+    },
+    {
+      "source": "app/src/main/assets/game/art/9171/warrior_female_outfit.png",
+      "destination": "src/main/assets/game/art/9171/warrior_female_outfit.png",
+      "gitBlob": "8360959c6cbca26e21bb69e8498db347276fdea0",
+      "bytes": 4188138
+    },
+    {
+      "source": "app/src/main/assets/game/art/9171/warrior_male_outfit.png",
+      "destination": "src/main/assets/game/art/9171/warrior_male_outfit.png",
+      "gitBlob": "3327c56eab7a824ec28af9b8bd2652f8a801ee34",
+      "bytes": 4184801
+    },
+    {
+      "source": "app/src/main/assets/game/art/9184/assasin_female_face.png",
+      "destination": "src/main/assets/game/art/9184/assasin_female_face.png",
+      "gitBlob": "c49bb366834bd3ce9f2346e1328031bd13fca9f6",
+      "bytes": 1038350
+    },
+    {
+      "source": "app/src/main/assets/game/art/9184/assasin_female_hair.png",
+      "destination": "src/main/assets/game/art/9184/assasin_female_hair.png",
+      "gitBlob": "5b8f097fe2bfecc8ed9231de44546940a60e3833",
+      "bytes": 859903
+    },
+    {
+      "source": "app/src/main/assets/game/art/9184/assasin_female_outfit.png",
+      "destination": "src/main/assets/game/art/9184/assasin_female_outfit.png",
+      "gitBlob": "302242e728d44199a3c0e3027108dd091e11b530",
+      "bytes": 905606
+    },
+    {
+      "source": "app/src/main/assets/game/art/9184/assasin_male_face.png",
+      "destination": "src/main/assets/game/art/9184/assasin_male_face.png",
+      "gitBlob": "1abfe92e76fd0f33e2c21d0e4f740c16a99552a5",
+      "bytes": 1269453
+    },
+    {
+      "source": "app/src/main/assets/game/art/9184/assasin_male_hair.png",
+      "destination": "src/main/assets/game/art/9184/assasin_male_hair.png",
+      "gitBlob": "65f231407d99170a9131881d521f8b760db06b10",
+      "bytes": 1083040
+    },
+    {
+      "source": "app/src/main/assets/game/art/9184/assasin_male_outfit.png",
+      "destination": "src/main/assets/game/art/9184/assasin_male_outfit.png",
+      "gitBlob": "e94879786ac901aa56e22037270bb92f98fb6f9b",
+      "bytes": 943545
+    },
+    {
+      "source": "app/src/main/assets/game/art/9184/knight_female_0_face.png",
+      "destination": "src/main/assets/game/art/9184/knight_female_0_face.png",
+      "gitBlob": "a2e9a05e0857160b0391df58bc559f6ae22146cc",
+      "bytes": 1842516
+    },
+    {
+      "source": "app/src/main/assets/game/art/9184/knight_female_10_outfit.png",
+      "destination": "src/main/assets/game/art/9184/knight_female_10_outfit.png",
+      "gitBlob": "ccd649a1e89cddc630a66183aabf97bdb0aa7fcf",
+      "bytes": 1168999
+    },
+    {
+      "source": "app/src/main/assets/game/art/9184/knight_female_11_face.png",
+      "destination": "src/main/assets/game/art/9184/knight_female_11_face.png",
+      "gitBlob": "07a9d493ddf2ad4bca9dac422f9e90c6d0f11db8",
+      "bytes": 1296363
+    },
+    {
+      "source": "app/src/main/assets/game/art/9184/knight_female_1_face.png",
+      "destination": "src/main/assets/game/art/9184/knight_female_1_face.png",
+      "gitBlob": "bf2333348a1255d52574f82c028f1d5ba4dc2272",
+      "bytes": 116653
+    },
+    {
+      "source": "app/src/main/assets/game/art/9184/knight_female_2_hair.png",
+      "destination": "src/main/assets/game/art/9184/knight_female_2_hair.png",
+      "gitBlob": "18b16092888ea2cbfe5ca7029dd9f2a0e408f549",
+      "bytes": 995216
+    },
+    {
+      "source": "app/src/main/assets/game/art/9184/knight_female_8_outfit.png",
+      "destination": "src/main/assets/game/art/9184/knight_female_8_outfit.png",
+      "gitBlob": "567dce34df27f2fa19e78be1e106f82f90fe5476",
+      "bytes": 1168912
+    },
+    {
+      "source": "app/src/main/assets/game/art/9184/knight_female_9_outfit.png",
+      "destination": "src/main/assets/game/art/9184/knight_female_9_outfit.png",
+      "gitBlob": "c7f14b3434b206affcb963feb3c4f2f40da86c9d",
+      "bytes": 1168878
+    },
+    {
+      "source": "app/src/main/assets/game/art/9184/knight_male_0_face.png",
+      "destination": "src/main/assets/game/art/9184/knight_male_0_face.png",
+      "gitBlob": "a112c5afc069e0c5f51944fae6f59c43151bd4b9",
+      "bytes": 1811056
+    },
+    {
+      "source": "app/src/main/assets/game/art/9184/knight_male_10_outfit.png",
+      "destination": "src/main/assets/game/art/9184/knight_male_10_outfit.png",
+      "gitBlob": "9d949c0ad3bff1258c9e709d3518a387d304d6d7",
+      "bytes": 1194791
+    },
+    {
+      "source": "app/src/main/assets/game/art/9184/knight_male_11_face.png",
+      "destination": "src/main/assets/game/art/9184/knight_male_11_face.png",
+      "gitBlob": "d62bebca08f6bc49d64d2ab69472e08fb2a88769",
+      "bytes": 1315414
+    },
+    {
+      "source": "app/src/main/assets/game/art/9184/knight_male_1_face.png",
+      "destination": "src/main/assets/game/art/9184/knight_male_1_face.png",
+      "gitBlob": "bf2333348a1255d52574f82c028f1d5ba4dc2272",
+      "bytes": 116653
+    },
+    {
+      "source": "app/src/main/assets/game/art/9184/knight_male_2_hair.png",
+      "destination": "src/main/assets/game/art/9184/knight_male_2_hair.png",
+      "gitBlob": "cf977269ac1327b106b9568bf52747c96bd8d116",
+      "bytes": 987390
+    },
+    {
+      "source": "app/src/main/assets/game/art/9184/knight_male_8_outfit.png",
+      "destination": "src/main/assets/game/art/9184/knight_male_8_outfit.png",
+      "gitBlob": "c9e67a5444d837aba6929c53c96861f5404dd8b0",
+      "bytes": 1195057
+    },
+    {
+      "source": "app/src/main/assets/game/art/9184/knight_male_9_outfit.png",
+      "destination": "src/main/assets/game/art/9184/knight_male_9_outfit.png",
+      "gitBlob": "833bdb69722a52cceb3a82524cb913ef7c8fc0ec",
+      "bytes": 1195273
+    },
+    {
+      "source": "app/src/main/assets/game/art/9184/necromancer_female_0_face.png",
+      "destination": "src/main/assets/game/art/9184/necromancer_female_0_face.png",
+      "gitBlob": "a2e9a05e0857160b0391df58bc559f6ae22146cc",
+      "bytes": 1842516
+    },
+    {
+      "source": "app/src/main/assets/game/art/9184/necromancer_female_11_outfit.png",
+      "destination": "src/main/assets/game/art/9184/necromancer_female_11_outfit.png",
+      "gitBlob": "787c9a37d519a33b319c8e650f97426e62a10c25",
+      "bytes": 1169694
+    },
+    {
+      "source": "app/src/main/assets/game/art/9184/necromancer_female_13_outfit.png",
+      "destination": "src/main/assets/game/art/9184/necromancer_female_13_outfit.png",
+      "gitBlob": "041738910bc5b7646c7e8334509571a171d68593",
+      "bytes": 1170326
+    },
+    {
+      "source": "app/src/main/assets/game/art/9184/necromancer_female_14_outfit.png",
+      "destination": "src/main/assets/game/art/9184/necromancer_female_14_outfit.png",
+      "gitBlob": "a2429585578e85c15fe6a30d0595e53f526d10bb",
+      "bytes": 1170352
+    },
+    {
+      "source": "app/src/main/assets/game/art/9184/necromancer_female_15_face.png",
+      "destination": "src/main/assets/game/art/9184/necromancer_female_15_face.png",
+      "gitBlob": "4312f16525b2405fb816bdb1cc4f6f54e6f2160e",
+      "bytes": 1296687
+    },
+    {
+      "source": "app/src/main/assets/game/art/9184/necromancer_female_1_face.png",
+      "destination": "src/main/assets/game/art/9184/necromancer_female_1_face.png",
+      "gitBlob": "bf2333348a1255d52574f82c028f1d5ba4dc2272",
+      "bytes": 116653
+    },
+    {
+      "source": "app/src/main/assets/game/art/9184/necromancer_female_2_hair.png",
+      "destination": "src/main/assets/game/art/9184/necromancer_female_2_hair.png",
+      "gitBlob": "a7a8848c5f0c30282e6e26b6a5a1053165b542a6",
+      "bytes": 999491
+    },
+    {
+      "source": "app/src/main/assets/game/art/9184/necromancer_male_0_face.png",
+      "destination": "src/main/assets/game/art/9184/necromancer_male_0_face.png",
+      "gitBlob": "a112c5afc069e0c5f51944fae6f59c43151bd4b9",
+      "bytes": 1811056
+    },
+    {
+      "source": "app/src/main/assets/game/art/9184/necromancer_male_11_outfit.png",
+      "destination": "src/main/assets/game/art/9184/necromancer_male_11_outfit.png",
+      "gitBlob": "99cecb5227ffce7ac186af39f58376a6e6e57fdf",
+      "bytes": 1165860
+    },
+    {
+      "source": "app/src/main/assets/game/art/9184/necromancer_male_12_outfit.png",
+      "destination": "src/main/assets/game/art/9184/necromancer_male_12_outfit.png",
+      "gitBlob": "8bbeef0bdb189c5b4a7ef0f437e4a85ae1ccfac7",
+      "bytes": 1165712
+    },
+    {
+      "source": "app/src/main/assets/game/art/9184/necromancer_male_13_outfit.png",
+      "destination": "src/main/assets/game/art/9184/necromancer_male_13_outfit.png",
+      "gitBlob": "d29767602c794cbd53ab381a62917d6b52b66b32",
+      "bytes": 1165755
+    },
+    {
+      "source": "app/src/main/assets/game/art/9184/necromancer_male_14_face.png",
+      "destination": "src/main/assets/game/art/9184/necromancer_male_14_face.png",
+      "gitBlob": "713b7ca2740e002c7e89cdc99eb69ebc55480e52",
+      "bytes": 1315479
+    },
+    {
+      "source": "app/src/main/assets/game/art/9184/necromancer_male_1_face.png",
+      "destination": "src/main/assets/game/art/9184/necromancer_male_1_face.png",
+      "gitBlob": "bf2333348a1255d52574f82c028f1d5ba4dc2272",
+      "bytes": 116653
+    },
+    {
+      "source": "app/src/main/assets/game/art/9184/necromancer_male_2_hair.png",
+      "destination": "src/main/assets/game/art/9184/necromancer_male_2_hair.png",
+      "gitBlob": "992fa9bfbffb3aac34d03a73bb8cc5854c70281a",
+      "bytes": 991364
+    },
+    {
+      "source": "app/src/main/assets/game/art/9184/shaman_female_face.png",
+      "destination": "src/main/assets/game/art/9184/shaman_female_face.png",
+      "gitBlob": "1b374baab6ce6a4b0ea9145bd3ef071885ea00ec",
+      "bytes": 1039094
+    },
+    {
+      "source": "app/src/main/assets/game/art/9184/shaman_female_hair.png",
+      "destination": "src/main/assets/game/art/9184/shaman_female_hair.png",
+      "gitBlob": "3cbf396358930970ebe981980a311385e82bd109",
+      "bytes": 970776
+    },
+    {
+      "source": "app/src/main/assets/game/art/9184/shaman_female_outfit.png",
+      "destination": "src/main/assets/game/art/9184/shaman_female_outfit.png",
+      "gitBlob": "0fabc38a3ae66cd940389291fd92129a59c820c1",
+      "bytes": 1072549
+    },
+    {
+      "source": "app/src/main/assets/game/art/9184/shaman_male_face.png",
+      "destination": "src/main/assets/game/art/9184/shaman_male_face.png",
+      "gitBlob": "10df78d32e2734767de643a2e255c8a3bc05c929",
+      "bytes": 1252420
+    },
+    {
+      "source": "app/src/main/assets/game/art/9184/shaman_male_hair.png",
+      "destination": "src/main/assets/game/art/9184/shaman_male_hair.png",
+      "gitBlob": "2c2853064ff51d402b8fc711fb07a8d13c857a15",
+      "bytes": 1073535
+    },
+    {
+      "source": "app/src/main/assets/game/art/9184/shaman_male_outfit.png",
+      "destination": "src/main/assets/game/art/9184/shaman_male_outfit.png",
+      "gitBlob": "2bdcdb2aad50cadfb62aa9770318897773c0eec2",
+      "bytes": 1025681
+    },
+    {
+      "source": "app/src/main/assets/game/art/9184/sura_female_face.png",
+      "destination": "src/main/assets/game/art/9184/sura_female_face.png",
+      "gitBlob": "4e5f0b3bb39dd4e719dcc367f8fc0434d30c6ed6",
+      "bytes": 1314951
+    },
+    {
+      "source": "app/src/main/assets/game/art/9184/sura_female_hair.png",
+      "destination": "src/main/assets/game/art/9184/sura_female_hair.png",
+      "gitBlob": "092039471b49477b3efd880ead4e9af10ddcad0f",
+      "bytes": 1066175
+    },
+    {
+      "source": "app/src/main/assets/game/art/9184/sura_female_outfit.png",
+      "destination": "src/main/assets/game/art/9184/sura_female_outfit.png",
+      "gitBlob": "66f1c700f6c03361bd7fdf6580cea1e51650248c",
+      "bytes": 1187057
+    },
+    {
+      "source": "app/src/main/assets/game/art/9184/sura_male_face.png",
+      "destination": "src/main/assets/game/art/9184/sura_male_face.png",
+      "gitBlob": "6129635beca18c7ba7e479d70fd7f9990fa7d146",
+      "bytes": 1106303
+    },
+    {
+      "source": "app/src/main/assets/game/art/9184/sura_male_hair.png",
+      "destination": "src/main/assets/game/art/9184/sura_male_hair.png",
+      "gitBlob": "adab4da5e51becb24f022e08a48f9ab65433d5ba",
+      "bytes": 1143065
+    },
+    {
+      "source": "app/src/main/assets/game/art/9184/sura_male_outfit.png",
+      "destination": "src/main/assets/game/art/9184/sura_male_outfit.png",
+      "gitBlob": "fa04c992f731ac4edc8ee38d7b695fb2c381ffc3",
+      "bytes": 1021791
+    },
+    {
+      "source": "app/src/main/assets/game/art/9184/warrior_female_face.png",
+      "destination": "src/main/assets/game/art/9184/warrior_female_face.png",
+      "gitBlob": "8d6797d992afcc9faeacdaecdecdc60dcd2c6764",
+      "bytes": 1315383
+    },
+    {
+      "source": "app/src/main/assets/game/art/9184/warrior_female_hair.png",
+      "destination": "src/main/assets/game/art/9184/warrior_female_hair.png",
+      "gitBlob": "5bf0799008329491ca76587665ea98cf89048306",
+      "bytes": 867713
+    },
+    {
+      "source": "app/src/main/assets/game/art/9184/warrior_female_outfit.png",
+      "destination": "src/main/assets/game/art/9184/warrior_female_outfit.png",
+      "gitBlob": "f5bac2cf809d293c4ca59ddcd6eb236122417cd1",
+      "bytes": 1078960
+    },
+    {
+      "source": "app/src/main/assets/game/art/9184/warrior_male_face.png",
+      "destination": "src/main/assets/game/art/9184/warrior_male_face.png",
+      "gitBlob": "1c8eea5f1f5a7c91968e045797c0532067a34bb7",
+      "bytes": 997735
+    },
+    {
+      "source": "app/src/main/assets/game/art/9184/warrior_male_hair.png",
+      "destination": "src/main/assets/game/art/9184/warrior_male_hair.png",
+      "gitBlob": "70955a24455d839fa85776fd51bbf5b873a421e7",
+      "bytes": 1073596
+    },
+    {
+      "source": "app/src/main/assets/game/art/9184/warrior_male_outfit.png",
+      "destination": "src/main/assets/game/art/9184/warrior_male_outfit.png",
+      "gitBlob": "f0c7c67c33be6b97b3793692d89fc95e0ce03fdc",
+      "bytes": 1096028
+    },
+    {
+      "source": "app/src/main/assets/game/art/9185/archer_female_0.mesh",
+      "destination": "src/main/assets/game/art/9185/archer_female_0.mesh",
+      "gitBlob": "be0961aa961f7c44d2d0d3d9ce4ce777e269d1a6",
+      "bytes": 240808
+    },
+    {
+      "source": "app/src/main/assets/game/art/9185/archer_female_1.mesh",
+      "destination": "src/main/assets/game/art/9185/archer_female_1.mesh",
+      "gitBlob": "97c382a629f7a8d35a8120cab17a317d98eaef25",
+      "bytes": 105484
+    },
+    {
+      "source": "app/src/main/assets/game/art/9185/archer_female_2.mesh",
+      "destination": "src/main/assets/game/art/9185/archer_female_2.mesh",
+      "gitBlob": "0a698c9e4cb9a73c53efb3af3c3f6c4353c621d8",
+      "bytes": 58048
+    },
+    {
+      "source": "app/src/main/assets/game/art/9185/archer_female_3.mesh",
+      "destination": "src/main/assets/game/art/9185/archer_female_3.mesh",
+      "gitBlob": "7b93e28f7b89a4f59230a08b83358800e0ba1e36",
+      "bytes": 357224
+    },
+    {
+      "source": "app/src/main/assets/game/art/9185/archer_male_0.mesh",
+      "destination": "src/main/assets/game/art/9185/archer_male_0.mesh",
+      "gitBlob": "a47b13c386a0a305a59b0b57e76c2179edca27bd",
+      "bytes": 141480
+    },
+    {
+      "source": "app/src/main/assets/game/art/9185/archer_male_1.mesh",
+      "destination": "src/main/assets/game/art/9185/archer_male_1.mesh",
+      "gitBlob": "e070b671356b41b659f4ff8e2d1ba3fe3c16c7b9",
+      "bytes": 54552
+    },
+    {
+      "source": "app/src/main/assets/game/art/9185/archer_male_2.mesh",
+      "destination": "src/main/assets/game/art/9185/archer_male_2.mesh",
+      "gitBlob": "91dc515ea7203587a684bc9d29aa7fc161d4ff82",
+      "bytes": 50128
+    },
+    {
+      "source": "app/src/main/assets/game/art/9185/archer_male_3.mesh",
+      "destination": "src/main/assets/game/art/9185/archer_male_3.mesh",
+      "gitBlob": "fbed336947903267f2af154c0ebe1bf3cb61c914",
+      "bytes": 282600
+    },
+    {
+      "source": "app/src/main/assets/game/art/9185/knight_female_16.mesh",
+      "destination": "src/main/assets/game/art/9185/knight_female_16.mesh",
+      "gitBlob": "3cff7fc4ff586f5451764130a61e92be9c91966a",
+      "bytes": 80592
+    },
+    {
+      "source": "app/src/main/assets/game/art/9185/knight_female_18.mesh",
+      "destination": "src/main/assets/game/art/9185/knight_female_18.mesh",
+      "gitBlob": "b1782465e60763e839d02afb7a2e33a6d4def75e",
+      "bytes": 171356
+    },
+    {
+      "source": "app/src/main/assets/game/art/9185/knight_female_2.mesh",
+      "destination": "src/main/assets/game/art/9185/knight_female_2.mesh",
+      "gitBlob": "8adc76c19b396e7f11b5c08a7f3adcbac491be41",
+      "bytes": 755284
+    },
+    {
+      "source": "app/src/main/assets/game/art/9185/knight_female_21.mesh",
+      "destination": "src/main/assets/game/art/9185/knight_female_21.mesh",
+      "gitBlob": "88c1afd79dd028d92ee27316abe8c66aaa8ef83d",
+      "bytes": 450336
+    },
+    {
+      "source": "app/src/main/assets/game/art/9185/knight_female_27.mesh",
+      "destination": "src/main/assets/game/art/9185/knight_female_27.mesh",
+      "gitBlob": "81af624a5be6bd0d5760620d8fe8923c2222b3c7",
+      "bytes": 232488
+    },
+    {
+      "source": "app/src/main/assets/game/art/9185/knight_male_16.mesh",
+      "destination": "src/main/assets/game/art/9185/knight_male_16.mesh",
+      "gitBlob": "bd1ec08505881979dbb3f41b4442690e2fb04de7",
+      "bytes": 87452
+    },
+    {
+      "source": "app/src/main/assets/game/art/9185/knight_male_18.mesh",
+      "destination": "src/main/assets/game/art/9185/knight_male_18.mesh",
+      "gitBlob": "26ab7d1d1b58f392bf7e89da8f21aea581ec0ba3",
+      "bytes": 176724
+    },
+    {
+      "source": "app/src/main/assets/game/art/9185/knight_male_2.mesh",
+      "destination": "src/main/assets/game/art/9185/knight_male_2.mesh",
+      "gitBlob": "cf9b06c62044c359b19fd63679c744cdf61530eb",
+      "bytes": 436060
+    },
+    {
+      "source": "app/src/main/assets/game/art/9185/knight_male_21.mesh",
+      "destination": "src/main/assets/game/art/9185/knight_male_21.mesh",
+      "gitBlob": "b23cf72beab9857024a3187241374dc803d7c7f7",
+      "bytes": 421120
+    },
+    {
+      "source": "app/src/main/assets/game/art/9185/knight_male_27.mesh",
+      "destination": "src/main/assets/game/art/9185/knight_male_27.mesh",
+      "gitBlob": "87495928476dc37b0e25c9fa5e791055d83a3f10",
+      "bytes": 230280
+    },
+    {
+      "source": "app/src/main/assets/game/art/9185/mage_female_0.mesh",
+      "destination": "src/main/assets/game/art/9185/mage_female_0.mesh",
+      "gitBlob": "b72cbe8027cabd7f8a7caf6fef8a20923dc95d58",
+      "bytes": 393132
+    },
+    {
+      "source": "app/src/main/assets/game/art/9185/mage_female_1.mesh",
+      "destination": "src/main/assets/game/art/9185/mage_female_1.mesh",
+      "gitBlob": "ac63a81b826ddcc4a13fe48bd28a2061ab5237e6",
+      "bytes": 107232
+    },
+    {
+      "source": "app/src/main/assets/game/art/9185/mage_female_2.mesh",
+      "destination": "src/main/assets/game/art/9185/mage_female_2.mesh",
+      "gitBlob": "7081a31a2b28a275c43e1ea0dd8b5255ea7d0ce1",
+      "bytes": 388560
+    },
+    {
+      "source": "app/src/main/assets/game/art/9185/mage_female_3.mesh",
+      "destination": "src/main/assets/game/art/9185/mage_female_3.mesh",
+      "gitBlob": "8b54c8890e0876bdc68ae16507cdcd2aa2fa680c",
+      "bytes": 27200
+    },
+    {
+      "source": "app/src/main/assets/game/art/9185/mage_male_0.mesh",
+      "destination": "src/main/assets/game/art/9185/mage_male_0.mesh",
+      "gitBlob": "1f9f9d4aa90e9f4a7763d1bbf9e343949db8066f",
+      "bytes": 233080
+    },
+    {
+      "source": "app/src/main/assets/game/art/9185/mage_male_1.mesh",
+      "destination": "src/main/assets/game/art/9185/mage_male_1.mesh",
+      "gitBlob": "fed7af30c8ac899884e92e87eca1d08ca8a8b221",
+      "bytes": 57112
+    },
+    {
+      "source": "app/src/main/assets/game/art/9185/mage_male_2.mesh",
+      "destination": "src/main/assets/game/art/9185/mage_male_2.mesh",
+      "gitBlob": "7bbfccf894aa005ba5167ef6b99b646ac838cbaf",
+      "bytes": 55132
+    },
+    {
+      "source": "app/src/main/assets/game/art/9185/mage_male_3.mesh",
+      "destination": "src/main/assets/game/art/9185/mage_male_3.mesh",
+      "gitBlob": "213e9b093f9dd24155fb8f9ac796b6ec4e9987d9",
+      "bytes": 268280
+    },
+    {
+      "source": "app/src/main/assets/game/art/9185/necromancer_female_2.mesh",
+      "destination": "src/main/assets/game/art/9185/necromancer_female_2.mesh",
+      "gitBlob": "036332f758a8d318f31ae617641b6142f050c15a",
+      "bytes": 754928
+    },
+    {
+      "source": "app/src/main/assets/game/art/9185/necromancer_female_20.mesh",
+      "destination": "src/main/assets/game/art/9185/necromancer_female_20.mesh",
+      "gitBlob": "7af461690c25fbede980547fb82d1d05c34a5e4f",
+      "bytes": 251328
+    },
+    {
+      "source": "app/src/main/assets/game/art/9185/necromancer_female_22.mesh",
+      "destination": "src/main/assets/game/art/9185/necromancer_female_22.mesh",
+      "gitBlob": "4cf0db9d6223ab6c26eef4a05a39beb735643f6b",
+      "bytes": 390696
+    },
+    {
+      "source": "app/src/main/assets/game/art/9185/necromancer_female_25.mesh",
+      "destination": "src/main/assets/game/art/9185/necromancer_female_25.mesh",
+      "gitBlob": "88c1afd79dd028d92ee27316abe8c66aaa8ef83d",
+      "bytes": 450336
+    },
+    {
+      "source": "app/src/main/assets/game/art/9185/necromancer_female_27.mesh",
+      "destination": "src/main/assets/game/art/9185/necromancer_female_27.mesh",
+      "gitBlob": "81e6a386364445cb1b65952637beb34e1246f014",
+      "bytes": 627576
+    },
+    {
+      "source": "app/src/main/assets/game/art/9185/necromancer_male_2.mesh",
+      "destination": "src/main/assets/game/art/9185/necromancer_male_2.mesh",
+      "gitBlob": "cf9b06c62044c359b19fd63679c744cdf61530eb",
+      "bytes": 436060
+    },
+    {
+      "source": "app/src/main/assets/game/art/9185/necromancer_male_23.mesh",
+      "destination": "src/main/assets/game/art/9185/necromancer_male_23.mesh",
+      "gitBlob": "1c0acbd3eb68f03c0c3b358da7349609beb4c5e3",
+      "bytes": 220948
+    },
+    {
+      "source": "app/src/main/assets/game/art/9185/necromancer_male_25.mesh",
+      "destination": "src/main/assets/game/art/9185/necromancer_male_25.mesh",
+      "gitBlob": "078a944f3c300ea45bfda1a5fea1cb4863948812",
+      "bytes": 581032
+    },
+    {
+      "source": "app/src/main/assets/game/art/9185/necromancer_male_26.mesh",
+      "destination": "src/main/assets/game/art/9185/necromancer_male_26.mesh",
+      "gitBlob": "231163fe35b476340fe41109e47fff8813c1beb2",
+      "bytes": 165648
+    },
+    {
+      "source": "app/src/main/assets/game/art/9185/necromancer_male_27.mesh",
+      "destination": "src/main/assets/game/art/9185/necromancer_male_27.mesh",
+      "gitBlob": "e18181020c357576a2b67eb70eb69fb2ac644d28",
+      "bytes": 165648
+    },
+    {
+      "source": "app/src/main/assets/game/art/9185/necromancer_male_30.mesh",
+      "destination": "src/main/assets/game/art/9185/necromancer_male_30.mesh",
+      "gitBlob": "837ef58d94ce8024644e638f27775d2d1a06d9ef",
+      "bytes": 421120
+    },
+    {
+      "source": "app/src/main/assets/game/art/9185/necromancer_male_32.mesh",
+      "destination": "src/main/assets/game/art/9185/necromancer_male_32.mesh",
+      "gitBlob": "20da8b7ef6d7888be8d1d8396aa8a8e1d4f9ff51",
+      "bytes": 627456
+    },
+    {
+      "source": "app/src/main/assets/game/art/9185/ninja_female_0.mesh",
+      "destination": "src/main/assets/game/art/9185/ninja_female_0.mesh",
+      "gitBlob": "e2b26338a27fa232d92024cb982169cbd0be87b6",
+      "bytes": 42152
+    },
+    {
+      "source": "app/src/main/assets/game/art/9185/ninja_female_1.mesh",
+      "destination": "src/main/assets/game/art/9185/ninja_female_1.mesh",
+      "gitBlob": "90f74b889b38ba7f481f1eff53a1ccbde7045a97",
+      "bytes": 403924
+    },
+    {
+      "source": "app/src/main/assets/game/art/9185/ninja_female_2.mesh",
+      "destination": "src/main/assets/game/art/9185/ninja_female_2.mesh",
+      "gitBlob": "3ed514171eee72151bbd53f0d5f1ce6b626f1040",
+      "bytes": 278200
+    },
+    {
+      "source": "app/src/main/assets/game/art/9185/ninja_male_0.mesh",
+      "destination": "src/main/assets/game/art/9185/ninja_male_0.mesh",
+      "gitBlob": "b536629793eb0d3b765805a4a61b3067e686d0d5",
+      "bytes": 102392
+    },
+    {
+      "source": "app/src/main/assets/game/art/9185/ninja_male_1.mesh",
+      "destination": "src/main/assets/game/art/9185/ninja_male_1.mesh",
+      "gitBlob": "ba733de6b752451be5eac4bd4347c8bdfb45ecad",
+      "bytes": 226400
+    },
+    {
+      "source": "app/src/main/assets/game/art/9185/ninja_male_2.mesh",
+      "destination": "src/main/assets/game/art/9185/ninja_male_2.mesh",
+      "gitBlob": "c8a4b9ad6116abee7724f4514a52a1f24483f5aa",
+      "bytes": 110128
+    },
+    {
+      "source": "app/src/main/assets/game/art/9185/ninja_male_3.mesh",
+      "destination": "src/main/assets/game/art/9185/ninja_male_3.mesh",
+      "gitBlob": "339eb984d4fddb7a2c8b7c72d53c6f43ed7bf133",
+      "bytes": 299336
+    },
+    {
+      "source": "app/src/main/assets/game/art/9185/shaman_female_0.mesh",
+      "destination": "src/main/assets/game/art/9185/shaman_female_0.mesh",
+      "gitBlob": "68f3cd05eea80f1a48035eaf524fc0a4311607d2",
+      "bytes": 332916
+    },
+    {
+      "source": "app/src/main/assets/game/art/9185/shaman_female_1.mesh",
+      "destination": "src/main/assets/game/art/9185/shaman_female_1.mesh",
+      "gitBlob": "1d7a71b6b136d2b86ae925c2e94ca24317312878",
+      "bytes": 54808
+    },
+    {
+      "source": "app/src/main/assets/game/art/9185/shaman_female_2.mesh",
+      "destination": "src/main/assets/game/art/9185/shaman_female_2.mesh",
+      "gitBlob": "c409f815035a5ddbfc9bf3a119791c8197cce860",
+      "bytes": 2884
+    },
+    {
+      "source": "app/src/main/assets/game/art/9185/shaman_female_3.mesh",
+      "destination": "src/main/assets/game/art/9185/shaman_female_3.mesh",
+      "gitBlob": "cec277079187036e94ff8f72a4f6f310b63ac7fa",
+      "bytes": 334792
+    },
+    {
+      "source": "app/src/main/assets/game/art/9185/shaman_male_0.mesh",
+      "destination": "src/main/assets/game/art/9185/shaman_male_0.mesh",
+      "gitBlob": "e6c314d2b3a07012ab632f51c7a80dce59a87b0f",
+      "bytes": 222260
+    },
+    {
+      "source": "app/src/main/assets/game/art/9185/shaman_male_1.mesh",
+      "destination": "src/main/assets/game/art/9185/shaman_male_1.mesh",
+      "gitBlob": "0eb451098df3824ae4470bfc449613a6d7f54d41",
+      "bytes": 91800
+    },
+    {
+      "source": "app/src/main/assets/game/art/9185/shaman_male_2.mesh",
+      "destination": "src/main/assets/game/art/9185/shaman_male_2.mesh",
+      "gitBlob": "bc65e03cba191e4f1219e66a5a824b65682d95c2",
+      "bytes": 287816
+    },
+    {
+      "source": "app/src/main/assets/game/art/9185/shaman_male_3.mesh",
+      "destination": "src/main/assets/game/art/9185/shaman_male_3.mesh",
+      "gitBlob": "e5d8992910683e8728dc03b0b38728d19b2812a4",
+      "bytes": 100384
+    },
+    {
+      "source": "art-source/character-bases/README.md",
+      "destination": "art-source/character-bases/README.md",
+      "gitBlob": "cb3c5d6922bb0984616ffa5b1258b8b2a9bd64d0",
+      "bytes": 6480
+    },
+    {
+      "source": "art-source/character-bases/class-profiles.json",
+      "destination": "art-source/character-bases/class-profiles.json",
+      "gitBlob": "c5dedd99f17439dda89f07680c9a799ec3cfcdfd",
+      "bytes": 3760
+    },
+    {
+      "source": "art-source/character-bases/de103/README.md",
+      "destination": "art-source/character-bases/de103/README.md",
+      "gitBlob": "b0332f3d8adcf70b4204c6d1440bc9ff2fb5d075",
+      "bytes": 3118
+    },
+    {
+      "source": "art-source/character-bases/de103/layered-combined-validation.json",
+      "destination": "art-source/character-bases/de103/layered-combined-validation.json",
+      "gitBlob": "4b29b82bda0febdcc2fcd2d61e6d71a310de13fd",
+      "bytes": 4833
+    },
+    {
+      "source": "art-source/character-bases/de103/layered-validation.json",
+      "destination": "art-source/character-bases/de103/layered-validation.json",
+      "gitBlob": "271a5c46a5be5b2b0ebbcd41dee026b70bca8a76",
+      "bytes": 24950
+    },
+    {
+      "source": "art-source/character-bases/deep-earth-base-female.glb",
+      "destination": "art-source/character-bases/deep-earth-base-female.glb",
+      "gitBlob": "7bba2f9b1d5d452a5203a9b7f63011efff9ec797",
+      "bytes": 1132836
+    },
+    {
+      "source": "art-source/character-bases/deep-earth-base-male.glb",
+      "destination": "art-source/character-bases/deep-earth-base-male.glb",
+      "gitBlob": "ecf7ae8266a518b601e1057d8700441c7bbedc57",
+      "bytes": 1117216
+    },
+    {
+      "source": "art-source/character-bases/validation.json",
+      "destination": "art-source/character-bases/validation.json",
+      "gitBlob": "50273872914df675414e227e28f5c9630c4328f1",
+      "bytes": 16743
+    },
+    {
+      "source": "docs/character_customization_mapping.json",
+      "destination": "docs/character_customization_mapping.json",
+      "gitBlob": "b9f837ba871cf60c5bdf44eeb198adba66c3f3d4",
+      "bytes": 3267
+    },
+    {
+      "source": "scripts/build_character_bases.py",
+      "destination": "scripts/build_character_bases.py",
+      "gitBlob": "8c6e8ce9716ccf9992bb12dc4a7fcb81bd50943c",
+      "bytes": 18688
+    },
+    {
+      "source": "scripts/build_layered_avatars.py",
+      "destination": "scripts/build_layered_avatars.py",
+      "gitBlob": "ad339c8fb2997e83f7c0195650ab4dea5253a3e2",
+      "bytes": 14736
+    },
+    {
+      "source": "scripts/export_character_editing.py",
+      "destination": "scripts/export_character_editing.py",
+      "gitBlob": "97dc991425bae2ebf23457b9d11a6afea0de5c0f",
+      "bytes": 5315
+    },
+    {
+      "source": "scripts/fit_character_garment.py",
+      "destination": "scripts/fit_character_garment.py",
+      "gitBlob": "a05bb316cbd954a964d247780f127368e0f0ae6c",
+      "bytes": 8763
+    },
+    {
+      "source": "scripts/retarget_character_animation.py",
+      "destination": "scripts/retarget_character_animation.py",
+      "gitBlob": "96ebd8909226e2ba91949dc8dc835ce172f4874a",
+      "bytes": 3706
+    },
+    {
+      "source": "scripts/test_character_body_pipeline.py",
+      "destination": "scripts/test_character_body_pipeline.py",
+      "gitBlob": "5a81fe968b8349b95bca5399c2cc2b6f6d509100",
+      "bytes": 5678
+    },
+    {
+      "source": "scripts/test_layered_avatars.py",
+      "destination": "scripts/test_layered_avatars.py",
+      "gitBlob": "e49991f73661566c88e5662a76b7084cfe692df8",
+      "bytes": 3987
+    },
+    {
+      "source": "scripts/test_retarget_character_animation.py",
+      "destination": "scripts/test_retarget_character_animation.py",
+      "gitBlob": "d477b6237d5a994f3123dd929fece6750d7a8824",
+      "bytes": 1386
+    }
+  ],
+  "nativeExport": {
+    "sourceCommit": "08afb89ac5939bd33f6c126ef61fc8d58568ed10",
+    "artifactId": 17178953043,
+    "note": "O ID do artefato não é o ID da execução. Use o URL de download no README.",
+    "models": [
+      {
+        "id": "assasin_female",
+        "joints": 79,
+        "animations": 154,
+        "bytes": 43796392
+      },
+      {
+        "id": "assasin_male",
+        "joints": 90,
+        "animations": 154,
+        "bytes": 44245760
+      },
+      {
+        "id": "shaman_female",
+        "joints": 93,
+        "animations": 123,
+        "bytes": 42827480
+      },
+      {
+        "id": "shaman_male",
+        "joints": 100,
+        "animations": 124,
+        "bytes": 40625200
+      },
+      {
+        "id": "sura_female",
+        "joints": 102,
+        "animations": 109,
+        "bytes": 40555960
+      },
+      {
+        "id": "sura_male",
+        "joints": 89,
+        "animations": 109,
+        "bytes": 40375096
+      },
+      {
+        "id": "warrior_female",
+        "joints": 84,
+        "animations": 140,
+        "bytes": 40201812
+      },
+      {
+        "id": "warrior_male",
+        "joints": 76,
+        "animations": 140,
+        "bytes": 41724448
+      }
+    ],
+    "equipment": 284
+  }
+}
